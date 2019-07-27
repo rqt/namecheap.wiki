@@ -1,6 +1,6 @@
 Methods to manipulate addresses. In contrast to the NameCheap API, it does not fall under the group `users`.
 
-<span id="table-of-contents"></span>
+<a name="table-of-contents"></a>
 
 - [`async getInfo(id: string|number): AddressDetail`](#async-getinfoid-stringnumber-addressdetail)
 - [`async getList(): Address[]`](#async-getlist-address)

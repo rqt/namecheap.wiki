@@ -1,6 +1,6 @@
 Methods to work with DNS.
 
-<span id="table-of-contents"></span>
+<a name="table-of-contents"></a>
 
 - [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
   * [`Host`](#type-host)

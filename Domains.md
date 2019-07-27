@@ -1,6 +1,6 @@
 Methods to check availability, register and retrieve account domains' info.
 
-<span id="table-of-contents"></span>
+<a name="table-of-contents"></a>
 
 - [`async create(options: Create): RegistrationResult`](#async-createoptions-create-registrationresult)
 - [`async check(options: string|Check): DomainCheck[]`](#async-checkoptions-stringcheck-domaincheck)

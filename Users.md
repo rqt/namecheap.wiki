@@ -1,6 +1,6 @@
 Methods related to the user.
 
-<span id="table-of-contents"></span>
+<a name="table-of-contents"></a>
 
 - [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
 
