@@ -1,0 +1,14 @@
+{
+  "name": "namecheap.wiki",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": { 
+    "wiki": "doc ../namecheap/wiki -W"
+  },
+  "repository": "git@github.com:rqt/namecheap.wiki.git",
+  "author": "Anton <anton@adc.sh>",
+  "license": "MIT",
+  "dependencies": {
+    "documentary": "^1.28.0"
+  }
+}
