@@ -1,10 +1,10 @@
 Methods related to the user.
 
-  * [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
+- [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
 
 <p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/0.svg?sanitize=true" width="25"></a></p>
 
-### `async getPricing(`<br/>&nbsp;&nbsp;`options: GetPricing,`<br/>`): Pricing`
+## `async getPricing(`<br/>&nbsp;&nbsp;`options: GetPricing,`<br/>`): Pricing`
 
 Returns pricing information for a requested product type.
 
@@ -84,87 +84,605 @@ __<a name="type-sslpricing">`SSLPricing`</a>__: The pricing of certificates.
 <summary>Show SSL Product Pricing</summary>
 
 __<a name="type-sslpurchase">`SSLPurchase`</a>__: The pricing to purchase certificates.
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><strong>instantssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>InstantSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/instantssl.aspx. 1-year purchase: <code>20.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>positivessl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PositiveSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/positivessl.aspx. 1-year purchase: <code>8.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>positivesslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PositiveSSL Wildcard</em> https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-wildcard.aspx. 1-year purchase: <code>76.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>premiumssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PremiumSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl.aspx. 1-year purchase: <code>79.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>quicksslPremium*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>56.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>rapidssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>10.95 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>rapidsslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>148.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSite*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>285.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSitePro*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>675.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteProWithEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>961.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteWithEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>666.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessid*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>98.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>389.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidWithEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>179.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>premiumsslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PremiumSSL Wildcard</em> https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl-wildcard.aspx. 1-year purchase: <code>169.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>essentialssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EssentialSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl.aspx. 1-year purchase: <code>18.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>essentialsslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EssentialSSL Wildcard</em> https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl-wildcard.aspx. 1-year purchase: <code>74.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>evSsl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EV SSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/ev.aspx. 1-year purchase: <code>78.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>instantsslPro*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>InstantSSL Pro</em> https://www.namecheap.com/security/ssl-certificates/comodo/instantssl-pro.aspx. 1-year purchase: <code>38.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>ssl123*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>39.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>sslWebServer*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>88.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>sslWebserverEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>163.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodossl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>35.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodosslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>170.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodosslMultiDomainSsl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>Multi-Domain SSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/multi-domain-ssl.aspx. 1-year purchase: <code>89.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodosslMultiDomainSslMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodosslEvMultiDomainSsl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EV Multi-Domain SSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/ev-multi-domain-ssl.aspx. 1-year purchase: <code>168.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodosslEvMultiDomainSslMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>positivesslMultiDomain*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PositiveSSL Multi-Domain</em> https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-multi-domain.aspx. 1-year purchase: <code>29.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>positivesslMultiDomainMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidMultiDomain*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>179.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidMultiDomainMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidWithEvMultiDomain*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>237.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidWithEvMultiDomainMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>unifiedCommunications*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>Unified Communications</em> https://www.namecheap.com/security/ssl-certificates/comodo/unified-communications.aspx. 1-year purchase: <code>89.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>unifiedCommunicationsMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>quicksslPremiumMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteProMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteProWithEvMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteWithEvMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>sgcSuperCertsMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>sslWebServerMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>sslWebserverEvMoresans*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+</table>
 
-|                     Name                     |                                                          Type                                                          |                                                                    Description                                                                    |
-| -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| __instantssl*__                              | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _InstantSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/instantssl.aspx. 1-year purchase: `20.88 USD`                             |
-| __positivessl*__                             | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PositiveSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/positivessl.aspx. 1-year purchase: `8.88 USD`                            |
-| __positivesslWildcard*__                     | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PositiveSSL Wildcard_ https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-wildcard.aspx. 1-year purchase: `76.88 USD`         |
-| __premiumssl*__                              | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PremiumSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl.aspx. 1-year purchase: `79.00 USD`                             |
-| __quicksslPremium*__                         | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `56.88 USD`                                                                                                                      |
-| __rapidssl*__                                | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `10.95 USD`                                                                                                                      |
-| __rapidsslWildcard*__                        | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `148.88 USD`                                                                                                                     |
-| __secureSite*__                              | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `285.88 USD`                                                                                                                     |
-| __secureSitePro*__                           | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `675.88 USD`                                                                                                                     |
-| __secureSiteProWithEv*__                     | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `961.88 USD`                                                                                                                     |
-| __secureSiteWithEv*__                        | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `666.88 USD`                                                                                                                     |
-| __trueBusinessid*__                          | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `98.00 USD`                                                                                                                      |
-| __trueBusinessidWildcard*__                  | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `389.00 USD`                                                                                                                     |
-| __trueBusinessidWithEv*__                    | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `179.00 USD`                                                                                                                     |
-| __premiumsslWildcard*__                      | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PremiumSSL Wildcard_ https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl-wildcard.aspx. 1-year purchase: `169.00 USD`          |
-| __essentialssl*__                            | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EssentialSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl.aspx. 1-year purchase: `18.88 USD`                         |
-| __essentialsslWildcard*__                    | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EssentialSSL Wildcard_ https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl-wildcard.aspx. 1-year purchase: `74.88 USD`       |
-| __evSsl*__                                   | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EV SSL_ https://www.namecheap.com/security/ssl-certificates/comodo/ev.aspx. 1-year purchase: `78.88 USD`                                         |
-| __instantsslPro*__                           | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _InstantSSL Pro_ https://www.namecheap.com/security/ssl-certificates/comodo/instantssl-pro.aspx. 1-year purchase: `38.88 USD`                     |
-| __ssl123*__                                  | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `39.00 USD`                                                                                                                      |
-| __sslWebServer*__                            | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `88.88 USD`                                                                                                                      |
-| __sslWebserverEv*__                          | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `163.88 USD`                                                                                                                     |
-| __comodossl*__                               | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `35.00 USD`                                                                                                                      |
-| __comodosslWildcard*__                       | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `170.00 USD`                                                                                                                     |
-| __comodosslMultiDomainSsl*__                 | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _Multi-Domain SSL_ https://www.namecheap.com/security/ssl-certificates/comodo/multi-domain-ssl.aspx. 1-year purchase: `89.88 USD`                 |
-| __comodosslMultiDomainSslMoresans*__         | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __comodosslEvMultiDomainSsl*__               | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EV Multi-Domain SSL_ https://www.namecheap.com/security/ssl-certificates/comodo/ev-multi-domain-ssl.aspx. 1-year purchase: `168.88 USD`          |
-| __comodosslEvMultiDomainSslMoresans*__       | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __positivesslMultiDomain*__                  | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PositiveSSL Multi-Domain_ https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-multi-domain.aspx. 1-year purchase: `29.88 USD` |
-| __positivesslMultiDomainMoresans*__          | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __trueBusinessidMultiDomain*__               | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `179.88 USD`                                                                                                                     |
-| __trueBusinessidMultiDomainMoresans*__       | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __trueBusinessidWithEvMultiDomain*__         | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `237.88 USD`                                                                                                                     |
-| __trueBusinessidWithEvMultiDomainMoresans*__ | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __unifiedCommunications*__                   | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _Unified Communications_ https://www.namecheap.com/security/ssl-certificates/comodo/unified-communications.aspx. 1-year purchase: `89.88 USD`     |
-| __unifiedCommunicationsMoresans*__           | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __secureSiteMoresans*__                      | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __quicksslPremiumMoresans*__                 | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __secureSiteProMoresans*__                   | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __secureSiteProWithEvMoresans*__             | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __secureSiteWithEvMoresans*__                | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __sgcSuperCertsMoresans*__                   | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __sslWebServerMoresans*__                    | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
-| __sslWebserverEvMoresans*__                  | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD`                                                                                                                       |
 
 __<a name="type-sslrenew">`SSLRenew`</a>__: The pricing to renew certificates.
-
-|                 Name                 |                                                          Type                                                          |                                                                   Description                                                                    |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| __instantssl*__                      | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _InstantSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/instantssl.aspx. 1-year renewal: `31.98 USD`                             |
-| __positivessl*__                     | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PositiveSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/positivessl.aspx. 1-year renewal: `7.28 USD`                            |
-| __positivesslWildcard*__             | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PositiveSSL Wildcard_ https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-wildcard.aspx. 1-year renewal: `77.08 USD`         |
-| __premiumssl*__                      | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PremiumSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl.aspx. 1-year renewal: `64.78 USD`                             |
-| __quicksslPremium*__                 | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `46.64 USD`                                                                                                                      |
-| __rapidssl*__                        | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `8.98 USD`                                                                                                                       |
-| __rapidsslWildcard*__                | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `122.08 USD`                                                                                                                     |
-| __secureSite*__                      | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `234.42 USD`                                                                                                                     |
-| __secureSitePro*__                   | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `554.22 USD`                                                                                                                     |
-| __secureSiteProWithEv*__             | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `788.74 USD`                                                                                                                     |
-| __secureSiteWithEv*__                | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `546.84 USD`                                                                                                                     |
-| __trueBusinessid*__                  | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `80.36 USD`                                                                                                                      |
-| __trueBusinessidWildcard*__          | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `318.98 USD`                                                                                                                     |
-| __trueBusinessidWithEv*__            | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `146.78 USD`                                                                                                                     |
-| __ssl123*__                          | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `31.98 USD`                                                                                                                      |
-| __sslWebServer*__                    | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `72.88 USD`                                                                                                                      |
-| __sslWebserverEv*__                  | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `134.38 USD`                                                                                                                     |
-| __essentialssl*__                    | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EssentialSSL_ https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl.aspx. 1-year renewal: `18.88 USD`                         |
-| __essentialsslWildcard*__            | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EssentialSSL Wildcard_ https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl-wildcard.aspx. 1-year renewal: `74.88 USD`       |
-| __evSsl*__                           | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EV SSL_ https://www.namecheap.com/security/ssl-certificates/comodo/ev.aspx. 1-year renewal: `118.90 USD`                                        |
-| __instantsslPro*__                   | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _InstantSSL Pro_ https://www.namecheap.com/security/ssl-certificates/comodo/instantssl-pro.aspx. 1-year renewal: `48.38 USD`                     |
-| __premiumsslWildcard*__              | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PremiumSSL Wildcard_ https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl-wildcard.aspx. 1-year renewal: `138.58 USD`          |
-| __comodossl*__                       | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `28.70 USD`                                                                                                                      |
-| __comodosslMultiDomainSsl*__         | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _Multi-Domain SSL_ https://www.namecheap.com/security/ssl-certificates/comodo/multi-domain-ssl.aspx. 1-year renewal: `73.70 USD`                 |
-| __comodosslEvMultiDomainSsl*__       | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _EV Multi-Domain SSL_ https://www.namecheap.com/security/ssl-certificates/comodo/ev-multi-domain-ssl.aspx. 1-year renewal: `203.26 USD`          |
-| __positivesslMultiDomain*__          | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _PositiveSSL Multi-Domain_ https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-multi-domain.aspx. 1-year renewal: `24.50 USD` |
-| __trueBusinessidMultiDomain*__       | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `147.50 USD`                                                                                                                     |
-| __trueBusinessidWithEvMultiDomain*__ | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `195.06 USD`                                                                                                                     |
-| __unifiedCommunications*__           | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | _Unified Communications_ https://www.namecheap.com/security/ssl-certificates/comodo/unified-communications.aspx. 1-year renewal: `73.70 USD`     |
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><strong>instantssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>InstantSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/instantssl.aspx. 1-year renewal: <code>31.98 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>positivessl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PositiveSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/positivessl.aspx. 1-year renewal: <code>7.28 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>positivesslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PositiveSSL Wildcard</em> https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-wildcard.aspx. 1-year renewal: <code>77.08 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>premiumssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PremiumSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl.aspx. 1-year renewal: <code>64.78 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>quicksslPremium*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>46.64 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>rapidssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>8.98 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>rapidsslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>122.08 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSite*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>234.42 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSitePro*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>554.22 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteProWithEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>788.74 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>secureSiteWithEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>546.84 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessid*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>80.36 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>318.98 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidWithEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>146.78 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>ssl123*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>31.98 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>sslWebServer*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>72.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>sslWebserverEv*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>134.38 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>essentialssl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EssentialSSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl.aspx. 1-year renewal: <code>18.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>essentialsslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EssentialSSL Wildcard</em> https://www.namecheap.com/security/ssl-certificates/comodo/essentialssl-wildcard.aspx. 1-year renewal: <code>74.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>evSsl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EV SSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/ev.aspx. 1-year renewal: <code>118.90 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>instantsslPro*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>InstantSSL Pro</em> https://www.namecheap.com/security/ssl-certificates/comodo/instantssl-pro.aspx. 1-year renewal: <code>48.38 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>premiumsslWildcard*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PremiumSSL Wildcard</em> https://www.namecheap.com/security/ssl-certificates/comodo/premiumssl-wildcard.aspx. 1-year renewal: <code>138.58 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodossl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>28.70 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodosslMultiDomainSsl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>Multi-Domain SSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/multi-domain-ssl.aspx. 1-year renewal: <code>73.70 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>comodosslEvMultiDomainSsl*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>EV Multi-Domain SSL</em> https://www.namecheap.com/security/ssl-certificates/comodo/ev-multi-domain-ssl.aspx. 1-year renewal: <code>203.26 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>positivesslMultiDomain*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>PositiveSSL Multi-Domain</em> https://www.namecheap.com/security/ssl-certificates/comodo/positivessl-multi-domain.aspx. 1-year renewal: <code>24.50 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidMultiDomain*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>147.50 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>trueBusinessidWithEvMultiDomain*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>195.06 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>unifiedCommunications*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td><em>Unified Communications</em> https://www.namecheap.com/security/ssl-certificates/comodo/unified-communications.aspx. 1-year renewal: <code>73.70 USD</code></td>
+ </tr>
+</table>
 </details>
 <br/>
 
@@ -179,18 +697,53 @@ __<a name="type-whoispricing">`WhoisPricing`</a>__: The pricing of the Whois Gua
 <summary>Show Whois Product Pricing</summary>
 
 __<a name="type-whoispurchase">`WhoisPurchase`</a>__: The pricing to purchase WHOIS guards.
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><strong>whoisguard5Pack*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>7.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>whoisguardDualPack*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>4.88 USD</code></td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>whoisguardProtectOne*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year purchase: <code>0.00 USD</code></td>
+ </tr>
+</table>
 
-|           Name            |                                                          Type                                                          |         Description         |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| __whoisguard5Pack*__      | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `7.88 USD` |
-| __whoisguardDualPack*__   | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `4.88 USD` |
-| __whoisguardProtectOne*__ | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year purchase: `0.00 USD` |
 
 __<a name="type-whoisrenew">`WhoisRenew`</a>__: The pricing to renew WHOIS guards.
-
-|           Name            |                                                          Type                                                          |        Description         |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| __whoisguardProtectOne*__ | <em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em> | 1-year renewal: `0.00 USD` |
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><strong>whoisguardProtectOne*</strong></td>
+  <td><em><a href="#type-product" title="A product consists of an array of prices for different durations.">Product</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>1-year renewal: <code>0.00 USD</code></td>
+ </tr>
+</table>
 </details>
 <br/>
 

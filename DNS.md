@@ -1,30 +1,103 @@
 Methods to work with DNS.
 
-  * [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
-    * [`Host`](#type-host)
+- [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
+  * [`Host`](#type-host)
 
 <p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/0.svg?sanitize=true" width="25"></a></p>
 
-### `async getHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>`): Hosts`
+## `async getHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>`): Hosts`
 
 Returns the information about the hosts.
 
 **`Hosts`**: `{ hosts: Host[], Domain: string, EmailType: string, IsUsingOurDNS: boolean }`
 
 __<a name="type-host">`Host`</a>__: The information about the host.
-
-|          Name           |       Type       |                                                       Description                                                       |
-| ----------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| __HostId*__             | <em>number</em>  | UniqueID of the host records, e.g., `151362331`.                                                                        |
-| __Name*__               | <em>string</em>  | The domain or subdomain for which host record is set, e.g., `*`, `@`.                                                   |
-| __Type*__               | <em>string</em>  | The type of host record that is set, e.g., `A`.                                                                         |
-| __Address*__            | <em>string</em>  | The value that is set for the host record (IP address for A record, URL for URL redirects, etc.), e.g., `10.28.121.54`. |
-| __MXPref*__             | <em>number</em>  | MXPreference number, e.g., `10`.                                                                                        |
-| __TTL*__                | <em>number</em>  | TTL value for the host record, e.g., `1799`.                                                                            |
-| __IsDDNSEnabled*__      | <em>boolean</em> | false                                                                                                                   |
-| __IsActive*__           | <em>boolean</em> | true                                                                                                                    |
-| __FriendlyName*__       | <em>string</em>  | ""                                                                                                                      |
-| __AssociatedAppTitle*__ | <em>string</em>  | ""                                                                                                                      |
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><strong>HostId*</strong></td>
+  <td><em>number</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>UniqueID of the host records, e.g., <code>151362331</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>Name*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The domain or subdomain for which host record is set, e.g., <code>*</code>, <code>@</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>Type*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The type of host record that is set, e.g., <code>A</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>Address*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The value that is set for the host record (IP address for A record, URL for URL redirects, etc.), e.g., <code>10.28.121.54</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>MXPref*</strong></td>
+  <td><em>number</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>MXPreference number, e.g., <code>10</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>TTL*</strong></td>
+  <td><em>number</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>TTL value for the host record, e.g., <code>1799</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>IsDDNSEnabled*</strong></td>
+  <td><em>boolean</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>false</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>IsActive*</strong></td>
+  <td><em>boolean</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>true</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>FriendlyName*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>""</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>AssociatedAppTitle*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>""</td>
+ </tr>
+</table>
 
 ```js
 /**

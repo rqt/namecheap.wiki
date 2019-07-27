@@ -1,7 +1,7 @@
 Methods to manipulate addresses. In contrast to the NameCheap API, it does not fall under the group `users`.
 
-  * [`async getInfo(id: string|number): AddressDetail`](#async-getinfoid-stringnumber-addressdetail)
-  * [`async getList(): Address[]`](#async-getlist-address)
+- [`async getInfo(id: string|number): AddressDetail`](#async-getinfoid-stringnumber-addressdetail)
+- [`async getList(): Address[]`](#async-getlist-address)
 
 <p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/0.svg?sanitize=true" width="25"></a></p>
 
@@ -9,29 +9,137 @@ Methods to manipulate addresses. In contrast to the NameCheap API, it does not f
 
 
 
-### `async getInfo(`<br/>&nbsp;&nbsp;`id: string|number,`<br/>`): AddressDetail`
+## `async getInfo(`<br/>&nbsp;&nbsp;`id: string|number,`<br/>`): AddressDetail`
 
 Gets information for the requested address ID.
 
 __<a name="type-addressdetail">`AddressDetail`</a>__
-
-|           Name           |      Type       |                        Description                        |
-| ------------------------ | --------------- | --------------------------------------------------------- |
-| __EmailAddress*__        | <em>string</em> | Email address of the user.                                |
-| __FirstName*__           | <em>string</em> | First name of the user.                                   |
-| __LastName*__            | <em>string</em> | Last name of the user.                                    |
-| JobTitle                 | <em>string</em> | Job designation of the user                               |
-| Organization             | <em>string</em> | Organization of the user.                                 |
-| __Address1*__            | <em>string</em> | StreetAddress1 of the user.                               |
-| Address2                 | <em>string</em> | StreetAddress2 of the user.                               |
-| __City*__                | <em>string</em> | City of the user.                                         |
-| __StateProvince*__       | <em>string</em> | State/Province of the user.                               |
-| __StateProvinceChoice*__ | <em>string</em> | State/Province choice of the user. Either `'S'` or `'P'`. |
-| __Zip*__                 | <em>string</em> | Zip/Postal code of the user.                              |
-| __Country*__             | <em>string</em> | Two letter country code of the user.                      |
-| __Phone*__               | <em>string</em> | Phone number in the format `+NNN.NNNNNNNNNN`.             |
-| PhoneExt                 | <em>string</em> | PhoneExt of the user.                                     |
-| Fax                      | <em>string</em> | Fax number in the format `+NNN.NNNNNNNNNN`.               |
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><strong>EmailAddress*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Email address of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>FirstName*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>First name of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>LastName*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Last name of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">JobTitle</td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Job designation of the user</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">Organization</td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Organization of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>Address1*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>StreetAddress1 of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">Address2</td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>StreetAddress2 of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>City*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>City of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>StateProvince*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>State/Province of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>StateProvinceChoice*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>State/Province choice of the user. Either <code>'S'</code> or <code>'P'</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>Zip*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Zip/Postal code of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>Country*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Two letter country code of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>Phone*</strong></td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Phone number in the format <code>+NNN.NNNNNNNNNN</code>.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">PhoneExt</td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>PhoneExt of the user.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">Fax</td>
+  <td><em>string</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Fax number in the format <code>+NNN.NNNNNNNNNN</code>.</td>
+ </tr>
+</table>
 
 ```js
 /**
@@ -66,17 +174,41 @@ const GetInfo = async (id, client) => {
 
 <p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/1.svg?sanitize=true" width="25"></a></p>
 
-### `async getList(): Address[]`
+## `async getList(): Address[]`
 
 Gets a list of address IDs and address names associated with the user account.
 
 __<a name="type-address">`Address`</a>__
-
-|       Name       |       Type       |                         Description                         |
-| ---------------- | ---------------- | ----------------------------------------------------------- |
-| __AddressId*__   | <em>number</em>  | A unique integer value that represents the address profile. |
-| __AddressName*__ | <em>number</em>  | The name of the address profile.                            |
-| __IsDefault*__   | <em>boolean</em> | Whether it is a default address.                            |
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><strong>AddressId*</strong></td>
+  <td><em>number</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>A unique integer value that represents the address profile.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>AddressName*</strong></td>
+  <td><em>number</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The name of the address profile.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong>IsDefault*</strong></td>
+  <td><em>boolean</em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Whether it is a default address.</td>
+ </tr>
+</table>
 
 ```js
 /**
