@@ -1,8 +1,5 @@
-## `dns`
-
 Methods to work with DNS.
 
-- [`dns`](#dns)
   * [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
     * [`Host`](#type-host)
 

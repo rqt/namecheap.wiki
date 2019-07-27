@@ -1,8 +1,5 @@
-## `users`
-
 Methods related to the user.
 
-- [`users`](#users)
   * [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
 
 <p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/0.svg?sanitize=true" width="25"></a></p>
