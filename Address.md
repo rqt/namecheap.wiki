@@ -236,14 +236,3 @@ const GetList = async (client) => {
 
 
 
-
-
-<p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/2.svg]]
-</a></p>
-
-<kbd><a href="/">Back To Readme</a></kbd>
-
-<p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/-1.svg]]
-</a></p>

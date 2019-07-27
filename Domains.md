@@ -1064,13 +1064,3 @@ const GetList = async (domain, client) => {
   CurrentPage: 1,
   PageSize: 20 }
 ```
-
-<p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/4.svg]]
-</a></p>
-
-<kbd><a href="/">Back To Readme</a></kbd>
-
-<p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/-1.svg]]
-</a></p>

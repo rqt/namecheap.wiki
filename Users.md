@@ -936,14 +936,3 @@ __<a name="type-whoisrenew">`WhoisRenew`</a>__: The pricing to renew WHOIS guard
 
 [Show Example SSL Purchase Pricing Output](https://github.com/rqt/namecheap/blob/master/doc/ssl-pricing.md)
 
-
-
-<p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/1.svg]]
-</a></p>
-
-<kbd><a href="/">Back To Readme</a></kbd>
-
-<p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/-1.svg]]
-</a></p>
