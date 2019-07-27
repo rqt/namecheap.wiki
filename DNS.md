@@ -3,7 +3,9 @@ Methods to work with DNS.
 - [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
   * [`Host`](#type-host)
 
-<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/0.svg?sanitize=true|width=25]]</a></p>
+<p align="center"><a href="#table-of-contents">
+[[/.documentary/section-breaks/0.svg|width=25]]
+</a></p>
 
 ## `async getHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>`): Hosts`
 
@@ -113,7 +115,7 @@ const GetHosts = async (domain, client) => {
 { Domain: 'rqt-example-2019-7-27-17-13-20.com',
   EmailType: 'FWD',
   IsUsingOurDNS: true,
-  hosts:
+  hosts: 
    [ { HostId: 652454,
        Name: 'www',
        Type: 'CNAME',
@@ -138,7 +140,9 @@ const GetHosts = async (domain, client) => {
 
 
 
-<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/1.svg?sanitize=true]]</a></p>
+<p align="center"><a href="#table-of-contents">
+[[/.documentary/section-breaks/1.svg]]
+</a></p>
 
 <kbd><a href="/">Back To Readme</a></kbd>
 
