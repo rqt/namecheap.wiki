@@ -249,12 +249,12 @@ const Create = async (domain, client) => {
 }
 ```
 ```js
-{ Domain: 'rqt-example-2019-7-27-17-13-57.com',
+{ Domain: 'rqt-example-2019-7-27-19-53-57.com',
   Registered: true,
   ChargedAmount: '9.0600',
-  DomainID: 428970,
-  OrderID: 1546508,
-  TransactionID: 2116061,
+  DomainID: 428980,
+  OrderID: 1546517,
+  TransactionID: 2116071,
   WhoisguardEnable: true,
   FreePositiveSSL: false,
   NonRealTimeDomain: false }
@@ -402,7 +402,7 @@ const Check = async (domain, client) => {
 [ { Domain: 'example.com',
     Available: false,
     ErrorNo: 0,
-    Description: true,
+    Description: '',
     IsPremiumName: false,
     PremiumRegistrationPrice: 0,
     PremiumRenewalPrice: 0,
@@ -413,7 +413,7 @@ const Check = async (domain, client) => {
   { Domain: 'example.net',
     Available: false,
     ErrorNo: 0,
-    Description: true,
+    Description: '',
     IsPremiumName: false,
     PremiumRegistrationPrice: 0,
     PremiumRenewalPrice: 0,
@@ -834,8 +834,8 @@ const GetInfo = async (domain, client) => {
 ```
 ```js
 { Status: 'Ok',
-  ID: 428971,
-  DomainName: 'rqt-example-2019-7-27-17-14-18.com',
+  ID: 428981,
+  DomainName: 'rqt-example-2019-7-27-19-54-15.com',
   OwnerName: 'zavr',
   IsOwner: true,
   IsPremium: false,
@@ -845,12 +845,12 @@ const GetInfo = async (domain, client) => {
      NumYears: 0 },
   Whoisguard: 
    { Enabled: 'True',
-     ID: 351546,
+     ID: 351554,
      ExpiredDate: '07/27/2020',
      EmailDetails: 
-      { WhoisGuardEmail: '17a386a0417b491c89e835c24edd11f0.protect@whoisguard.com',
+      { WhoisGuardEmail: '84fd7a62ec004d3f834b71e4747e19ce.protect@whoisguard.com',
         ForwardedTo: 'zoidberg@futurama.bz',
-        LastAutoEmailChangeDate: true,
+        LastAutoEmailChangeDate: '',
         AutoEmailChangeFrequencyDays: 3 } },
   PremiumDnsSubscription: 
    { UseAutoRenew: false,
@@ -1051,8 +1051,8 @@ const GetList = async (domain, client) => {
 ```
 ```js
 { domains: 
-   [ { ID: 428972,
-       Name: 'rqt-example-2019-7-27-17-14-35.com',
+   [ { ID: 428982,
+       Name: 'rqt-example-2019-7-27-19-54-50.com',
        User: 'zavr',
        Created: '07/27/2019',
        Expires: '07/27/2020',

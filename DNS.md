@@ -114,28 +114,28 @@ const GetHosts = async (domain, client) => {
 }
 ```
 ```js
-{ Domain: 'rqt-example-2019-7-27-17-13-20.com',
+{ Domain: 'rqt-example-2019-7-27-19-50-09.com',
   EmailType: 'FWD',
   IsUsingOurDNS: true,
   hosts: 
-   [ { HostId: 652454,
+   [ { HostId: 652466,
        Name: 'www',
        Type: 'CNAME',
        Address: 'parkingpage.namecheap.com.',
        MXPref: 10,
        TTL: 1800,
-       AssociatedAppTitle: true,
-       FriendlyName: true,
+       AssociatedAppTitle: '',
+       FriendlyName: '',
        IsActive: true,
        IsDDNSEnabled: false },
-     { HostId: 652455,
+     { HostId: 652467,
        Name: '@',
        Type: 'URL',
-       Address: 'http://www.rqt-example-2019-7-27-17-13-20.com?from=@',
+       Address: 'http://www.rqt-example-2019-7-27-19-50-09.com?from=@',
        MXPref: 10,
        TTL: 1800,
-       AssociatedAppTitle: true,
-       FriendlyName: true,
+       AssociatedAppTitle: '',
+       FriendlyName: '',
        IsActive: true,
        IsDDNSEnabled: false } ] }
 ```
