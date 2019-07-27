@@ -2,7 +2,7 @@ Methods related to the user.
 
 - [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/0.svg?sanitize=true" width="25"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/0.svg?sanitize=true|width=25]]</a></p>
 
 ## `async getPricing(`<br/>&nbsp;&nbsp;`options: GetPricing,`<br/>`): Pricing`
 
@@ -936,8 +936,8 @@ __<a name="type-whoisrenew">`WhoisRenew`</a>__: The pricing to renew WHOIS guard
 
 
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/1.svg?sanitize=true"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/1.svg?sanitize=true]]</a></p>
 
 <kbd><a href="/">Back To Readme</a></kbd>
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/-1.svg?sanitize=true"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/-1.svg?sanitize=true]]</a></p>

@@ -3,7 +3,7 @@ Methods to manipulate addresses. In contrast to the NameCheap API, it does not f
 - [`async getInfo(id: string|number): AddressDetail`](#async-getinfoid-stringnumber-addressdetail)
 - [`async getList(): Address[]`](#async-getlist-address)
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/0.svg?sanitize=true" width="25"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/0.svg?sanitize=true|width=25]]</a></p>
 
 
 
@@ -172,7 +172,7 @@ const GetInfo = async (id, client) => {
   EmailAddress: 'zoidberg@futurama.bz' }
 ```
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/1.svg?sanitize=true" width="25"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/1.svg?sanitize=true|width=25]]</a></p>
 
 ## `async getList(): Address[]`
 
@@ -234,8 +234,8 @@ const GetList = async (client) => {
 
 
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/2.svg?sanitize=true"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/2.svg?sanitize=true]]</a></p>
 
 <kbd><a href="/">Back To Readme</a></kbd>
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/-1.svg?sanitize=true"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/-1.svg?sanitize=true]]</a></p>

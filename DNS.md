@@ -3,7 +3,7 @@ Methods to work with DNS.
 - [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
   * [`Host`](#type-host)
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/0.svg?sanitize=true" width="25"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/0.svg?sanitize=true|width=25]]</a></p>
 
 ## `async getHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>`): Hosts`
 
@@ -136,10 +136,10 @@ const GetHosts = async (domain, client) => {
        IsDDNSEnabled: false } ] }
 ```
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/1.svg?sanitize=true" width="25"></a></p>
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/2.svg?sanitize=true"></a></p>
+
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/1.svg?sanitize=true]]</a></p>
 
 <kbd><a href="/">Back To Readme</a></kbd>
 
-<p align="center"><a href="#table-of-contents"><img src="/.documentary/section-breaks/-1.svg?sanitize=true"></a></p>
+<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/-1.svg?sanitize=true]]</a></p>
