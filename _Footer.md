@@ -1,4 +1,4 @@
-<p align="center"><a href="#top">
+<p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/-1.svg]]
 </a></p>
 

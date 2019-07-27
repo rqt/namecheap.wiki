@@ -1,8 +1,10 @@
 Methods related to the user.
 
+<span id="table-of-contents"></span>
+
 - [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
 
-<p align="center"><a href="#top">
+<p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 

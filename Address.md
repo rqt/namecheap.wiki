@@ -1,9 +1,11 @@
 Methods to manipulate addresses. In contrast to the NameCheap API, it does not fall under the group `users`.
 
+<span id="table-of-contents"></span>
+
 - [`async getInfo(id: string|number): AddressDetail`](#async-getinfoid-stringnumber-addressdetail)
 - [`async getList(): Address[]`](#async-getlist-address)
 
-<p align="center"><a href="#top">
+<p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
@@ -174,7 +176,7 @@ const GetInfo = async (id, client) => {
   EmailAddress: 'zoidberg@futurama.bz' }
 ```
 
-<p align="center"><a href="#top">
+<p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 

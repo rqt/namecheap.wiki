@@ -1,9 +1,11 @@
 Methods to work with DNS.
 
+<span id="table-of-contents"></span>
+
 - [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
   * [`Host`](#type-host)
 
-<p align="center"><a href="#top">
+<p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
