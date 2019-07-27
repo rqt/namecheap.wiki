@@ -4,7 +4,7 @@ Methods to work with DNS.
 
 - [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
   * [`Host`](#type-host)
-- [`async setHosts(domain: string, hosts: HostParams, opts: DNSSetOptions): { Domain: string, IsSuccess: boolean }`](#async-sethostsdomain-stringhosts-hostparamsopts-dnssetoptions--domain-string-issuccess-boolean-)
+- [`async setHosts(domain: string, hosts: !Array<!HostParams>, opts: !DNSSetOptions): { Domain: string, IsSuccess: boolean }`](#async-sethostsdomain-stringhosts-arrayhostparamsopts-dnssetoptions--domain-string-issuccess-boolean-)
   * [`HostParams`](#type-hostparams)
   * [`DNSSetOptions`](#type-dnssetoptions)
 
@@ -117,11 +117,11 @@ const GetHosts = async (domain, client) => {
 }
 ```
 ```js
-{ Domain: 'rqt-example-2019-7-27-21-17-07.com',
+{ Domain: 'rqt-example-2019-7-27-21-26-20.com',
   EmailType: 'FWD',
   IsUsingOurDNS: true,
   hosts: 
-   [ { HostId: 652496,
+   [ { HostId: 652504,
        Name: 'www',
        Type: 'CNAME',
        Address: 'parkingpage.namecheap.com.',
@@ -131,10 +131,10 @@ const GetHosts = async (domain, client) => {
        FriendlyName: '',
        IsActive: true,
        IsDDNSEnabled: false },
-     { HostId: 652497,
+     { HostId: 652505,
        Name: '@',
        Type: 'URL',
-       Address: 'http://www.rqt-example-2019-7-27-21-17-07.com?from=@',
+       Address: 'http://www.rqt-example-2019-7-27-21-26-20.com?from=@',
        MXPref: 10,
        TTL: 1800,
        AssociatedAppTitle: '',
@@ -145,7 +145,7 @@ const GetHosts = async (domain, client) => {
 
 
 
-## `async setHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>&nbsp;&nbsp;`hosts: HostParams,`<br/>&nbsp;&nbsp;`opts: DNSSetOptions,`<br/>`): { Domain: string, IsSuccess: boolean }`
+## `async setHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>&nbsp;&nbsp;`hosts: !Array<!HostParams>,`<br/>&nbsp;&nbsp;`opts: !DNSSetOptions,`<br/>`): { Domain: string, IsSuccess: boolean }`
 
 Sets all hosts on the domain to the given array. All hosts will be overridden, and those not present in _hosts_ array will be removed. The example shows how to _update_ hosts.
 
@@ -254,9 +254,9 @@ const { hosts: updated } = await client.dns.getHosts(domain)
 console.log('Updated: ', updated)
 ```
 ```js
-Result: { Domain: 'rqt-example-2019-7-27-21-23-00.com',
+Result: { Domain: 'rqt-example-2019-7-27-21-26-45.com',
   IsSuccess: true }
-Updated:  [ { HostId: 652503,
+Updated:  [ { HostId: 652508,
     Name: '@',
     Type: 'A',
     Address: '192.168.1.0',
@@ -266,7 +266,7 @@ Updated:  [ { HostId: 652503,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 652501,
+  { HostId: 652506,
     Name: 'www',
     Type: 'CNAME',
     Address: 'parkingpage.namecheap.com.',
@@ -276,10 +276,10 @@ Updated:  [ { HostId: 652503,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 652502,
+  { HostId: 652507,
     Name: '@',
     Type: 'URL',
-    Address: 'http://www.rqt-example-2019-7-27-21-23-00.com?from=@',
+    Address: 'http://www.rqt-example-2019-7-27-21-26-45.com?from=@',
     MXPref: 10,
     TTL: 1800,
     AssociatedAppTitle: '',
