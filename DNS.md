@@ -113,7 +113,7 @@ const GetHosts = async (domain, client) => {
 { Domain: 'rqt-example-2019-7-27-17-13-20.com',
   EmailType: 'FWD',
   IsUsingOurDNS: true,
-  hosts: 
+  hosts:
    [ { HostId: 652454,
        Name: 'www',
        Type: 'CNAME',
@@ -142,4 +142,6 @@ const GetHosts = async (domain, client) => {
 
 <kbd><a href="/">Back To Readme</a></kbd>
 
-<p align="center"><a href="#table-of-contents">[[/.documentary/section-breaks/-1.svg?sanitize=true]]</a></p>
+<p align="center"><a href="#table-of-contents">
+[[/.documentary/section-breaks/-1.svg]]
+</a></p>
