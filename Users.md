@@ -2,7 +2,7 @@ Methods related to the user.
 
 - [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
 
-<p align="center"><a href="#table-of-contents">
+<p align="center"><a href="#top">
 [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 

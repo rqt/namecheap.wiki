@@ -5,7 +5,7 @@ Methods to check availability, register and retrieve account domains' info.
 - [`async getInfo(options: string|GetInfo): DomainInfo`](#async-getinfooptions-stringgetinfo-domaininfo)
 - [`async getList(options?: GetList): { domains, TotalItems, CurrentPage, PageSize }`](#async-getlistoptions-getlist--domains-totalitems-currentpage-pagesize-)
 
-<p align="center"><a href="#table-of-contents">
+<p align="center"><a href="#top">
 [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
@@ -258,7 +258,7 @@ const Create = async (domain, client) => {
   NonRealTimeDomain: false }
 ```
 
-<p align="center"><a href="#table-of-contents">
+<p align="center"><a href="#top">
 [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 
@@ -421,7 +421,7 @@ const Check = async (domain, client) => {
     EapFee: '0.0' } ]
 ```
 
-<p align="center"><a href="#table-of-contents">
+<p align="center"><a href="#top">
 [[/.documentary/section-breaks/2.svg|width=25]]
 </a></p>
 
@@ -867,7 +867,7 @@ const GetInfo = async (domain, client) => {
   Modificationrights: { All: true } }
 ```
 
-<p align="center"><a href="#table-of-contents">
+<p align="center"><a href="#top">
 [[/.documentary/section-breaks/3.svg|width=25]]
 </a></p>
 

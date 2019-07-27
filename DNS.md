@@ -3,7 +3,7 @@ Methods to work with DNS.
 - [`async getHosts(domain: string): Hosts`](#async-gethostsdomain-string-hosts)
   * [`Host`](#type-host)
 
-<p align="center"><a href="#table-of-contents">
+<p align="center"><a href="#top">
 [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
