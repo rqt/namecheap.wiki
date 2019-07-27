@@ -143,7 +143,9 @@ const GetHosts = async (domain, client) => {
        IsDDNSEnabled: false } ] }
 ```
 
-
+<p align="center"><a href="#table-of-contents">
+[[/.documentary/section-breaks/1.svg|width=25]]
+</a></p>
 
 ## `async setHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>&nbsp;&nbsp;`hosts: !Array<!HostParams>,`<br/>&nbsp;&nbsp;`opts: !DNSSetOptions,`<br/>`): { Domain: string, IsSuccess: boolean }`
 
