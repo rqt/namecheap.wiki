@@ -117,11 +117,11 @@ const GetHosts = async (domain, client) => {
 }
 ```
 ```js
-{ Domain: 'rqt-example-2019-7-27-21-26-20.com',
+{ Domain: 'rqt-example-2019-7-27-23-02-59.com',
   EmailType: 'FWD',
   IsUsingOurDNS: true,
   hosts: 
-   [ { HostId: 652504,
+   [ { HostId: 652515,
        Name: 'www',
        Type: 'CNAME',
        Address: 'parkingpage.namecheap.com.',
@@ -131,10 +131,10 @@ const GetHosts = async (domain, client) => {
        FriendlyName: '',
        IsActive: true,
        IsDDNSEnabled: false },
-     { HostId: 652505,
+     { HostId: 652516,
        Name: '@',
        Type: 'URL',
-       Address: 'http://www.rqt-example-2019-7-27-21-26-20.com?from=@',
+       Address: 'http://www.rqt-example-2019-7-27-23-02-59.com?from=@',
        MXPref: 10,
        TTL: 1800,
        AssociatedAppTitle: '',
@@ -172,7 +172,7 @@ Sets all hosts on the domain to the given array. All hosts will be overridden, a
  </tr>
  <tr></tr>
  <tr>
-  <td>The type of DNS record: <code>A</code>, <code>AAAA</code>, <code>ALIAS</code>, <code>CAA</code>, <code>CNAME</code>, <code>MX</code>, <code>MXE</code>, <code>NS</code>, <code>TXT</code>, <code>URL</code>, <code>URL301</code>, <code>FRAME'</code>.</td>
+  <td>The type of DNS record: <code>A</code>, <code>AAAA</code>, <code>ALIAS</code>, <code>CAA</code>, <code>CNAME</code>, <code>MX</code>, <code>MXE</code>, <code>NS</code>, <code>TXT</code>, <code>URL</code>, <code>URL301</code>, <code>FRAME</code>.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>Address*</strong></td>
@@ -254,9 +254,9 @@ const { hosts: updated } = await client.dns.getHosts(domain)
 console.log('Updated: ', updated)
 ```
 ```js
-Result: { Domain: 'rqt-example-2019-7-27-21-26-45.com',
+Result: { Domain: 'rqt-example-2019-7-27-23-04-05.com',
   IsSuccess: true }
-Updated:  [ { HostId: 652508,
+Updated:  [ { HostId: 652519,
     Name: '@',
     Type: 'A',
     Address: '192.168.1.0',
@@ -266,7 +266,7 @@ Updated:  [ { HostId: 652508,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 652506,
+  { HostId: 652517,
     Name: 'www',
     Type: 'CNAME',
     Address: 'parkingpage.namecheap.com.',
@@ -276,10 +276,10 @@ Updated:  [ { HostId: 652508,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 652507,
+  { HostId: 652518,
     Name: '@',
     Type: 'URL',
-    Address: 'http://www.rqt-example-2019-7-27-21-26-45.com?from=@',
+    Address: 'http://www.rqt-example-2019-7-27-23-04-05.com?from=@',
     MXPref: 10,
     TTL: 1800,
     AssociatedAppTitle: '',
