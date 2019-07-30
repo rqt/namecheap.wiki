@@ -147,16 +147,23 @@ __<a name="type-addressdetail">`AddressDetail`</a>__
  </tr>
 </table>
 
+_The example shows how to get the details of the default address, which can then be used in a purchase of a domain name._
+
+<table>
+<tr><th><a href="../blob/master/example/run/address/get-info.js">Source</a></th><th>Output</th></tr>
+<tr><td>
+
 ```js
-/**
- * @param {string|number} id The address to get info about.
- * @param {NameCheap} client
- */
-const GetInfo = async (id, client) => {
-  const res = await client.address.getInfo(id)
-  return res
-}
+const addresses =
+  await namecheap.address.getList()
+const { AddressId } =
+  addresses.find(({ IsDefault }) => IsDefault)
+const res =
+  await namecheap.address.getInfo(AddressId)
 ```
+</td>
+<td>
+
 ```js
 { AddressId: 101235,
   UserName: 'zavr',
@@ -177,6 +184,8 @@ const GetInfo = async (id, client) => {
   PhoneExt: '',
   EmailAddress: 'zoidberg@futurama.bz' }
 ```
+</td></tr>
+</table>
 
 <p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/1.svg|width=25]]
