@@ -3,6 +3,17 @@ Methods related to the user.
 <a name="table-of-contents"></a>
 
 - [`async getPricing(options: GetPricing): Pricing`](#async-getpricingoptions-getpricing-pricing)
+  * [`GetPricing`](#type-getpricing)
+  * [`Pricing`](#type-pricing)
+  * [`Product`](#type-product)
+  * [`Price`](#type-price)
+  * [`DomainPricing`](#type-domainpricing)
+  * [`SSLPricing`](#type-sslpricing)
+  * [`SSLPurchase`](#type-sslpurchase)
+  * [`SSLRenew`](#type-sslrenew)
+  * [`WhoisPricing`](#type-whoispricing)
+  * [`WhoisPurchase`](#type-whoispurchase)
+  * [`WhoisRenew`](#type-whoisrenew)
 
 <p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/0.svg|width=25]]
@@ -16,10 +27,10 @@ __<a name="type-getpricing">`GetPricing`</a>__: Options to get pricing info. htt
 
 |   Name    |      Type       |                                                 Description                                                  |
 | --------- | --------------- | ------------------------------------------------------------------------------------------------------------ |
-| __type*__ | <em>string</em> | Product Type to get pricing information. One of `('DOMAIN'\|'SSLCERTIFICATE'\|'WHOISGUARD')`                 |
+| __type*__ | <em>string</em> | Product Type to get pricing information.<br/>One of `DOMAIN`, `SSLCERTIFICATE`, `WHOISGUARD`.                |
 | category  | <em>string</em> | Specific category within a product type, e.g., `DOMAINS`, `COMODO`, `WHOISGUARD`.                            |
 | promoCode | <em>string</em> | Promotional (coupon) code for the user.                                                                      |
-| action    | <em>string</em> | Specific action within a product type. One of `('REGISTER'\|'PURCHASE'\|'RENEW'\|'REACTIVATE'\|'TRANSFER')`. |
+| action    | <em>string</em> | Specific action within a product type.<br/>One of `REGISTER`, `PURCHASE`, `RENEW`, `REACTIVATE`, `TRANSFER`. |
 | product   | <em>string</em> | The name of the product within a product type, e.g., `COM`, `INSTANTSSL`, `WHOISGUARD-PROTECT-ONE`.          |
 
 The returned object will contain data according to requested types, categories, actions and products.

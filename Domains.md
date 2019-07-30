@@ -3,9 +3,25 @@ Methods to check availability, register and retrieve account domains' info.
 <a name="table-of-contents"></a>
 
 - [`async create(options: Create): RegistrationResult`](#async-createoptions-create-registrationresult)
+  * [`Create`](#type-create)
+  * [`PremiumInfo`](#type-premiuminfo)
+  * [`RegistrationResult`](#type-registrationresult)
 - [`async check(options: string|Check): DomainCheck[]`](#async-checkoptions-stringcheck-domaincheck)
+  * [`Check`](#type-check)
+  * [`DomainCheck`](#type-domaincheck)
 - [`async getInfo(options: string|GetInfo): DomainInfo`](#async-getinfooptions-stringgetinfo-domaininfo)
+  * [`GetInfo`](#type-getinfo)
+  * [`DomainInfo`](#type-domaininfo)
+  * [`DomainDetails`](#type-domaindetails)
+  * [`LockDetails`](#type-lockdetails)
+  * [`Whoisguard`](#type-whoisguard)
+  * [`EmailDetails`](#type-emaildetails)
+  * [`PremiumDnsSubscription`](#type-premiumdnssubscription)
+  * [`DnsDetails`](#type-dnsdetails)
+  * [`ModificationRights`](#type-modificationrights)
 - [`async getList(options?: GetList): { domains, TotalItems, CurrentPage, PageSize }`](#async-getlistoptions-getlist--domains-totalitems-currentpage-pagesize-)
+  * [`GetList`](#type-getlist)
+  * [`Domain`](#type-domain)
 
 <p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/0.svg|width=25]]
@@ -249,12 +265,12 @@ const Create = async (domain, client) => {
 }
 ```
 ```js
-{ Domain: 'rqt-example-2019-7-27-19-53-57.com',
+{ Domain: 'rqt-example-2019-7-31-00-41-51.com',
   Registered: true,
   ChargedAmount: '9.0600',
-  DomainID: 428980,
-  OrderID: 1546517,
-  TransactionID: 2116071,
+  DomainID: 429215,
+  OrderID: 1548540,
+  TransactionID: 2118751,
   WhoisguardEnable: true,
   FreePositiveSSL: false,
   NonRealTimeDomain: false }
@@ -504,11 +520,12 @@ __<a name="type-domaininfo">`DomainInfo`</a>__
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>Status*</strong></td>
-  <td><em>('Ok' | 'Locked' | 'Expired')</em></td>
+  <td><em>string</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>Indicates the status of the domain, e.g., <code>OK</code>.</td>
+  <td>Indicates the status of the domain, e.g., <code>Ok</code>.
+Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>DomainDetails*</strong></td>
@@ -551,7 +568,7 @@ __<a name="type-domaininfo">`DomainInfo`</a>__
   <td>null</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>ModificationRights*</strong></td>
+  <td rowSpan="3" align="center"><strong>Modificationrights*</strong></td>
   <td><em>[ModificationRights](#type-modificationrights)</em></td>
  </tr>
  <tr></tr>
@@ -594,7 +611,7 @@ __<a name="type-domaindetails">`DomainDetails`</a>__
 </table>
 
 
-__<a name="type-lockdetails">`LockDetails`</a>__
+`Object` __<a name="type-lockdetails">`LockDetails`</a>__
 
 
 
@@ -659,7 +676,7 @@ __<a name="type-emaildetails">`EmailDetails`</a>__
  </tr>
  <tr></tr>
  <tr>
-  <td><code>example@adc.sh</code></td>
+  <td><code>example＠adc.sh</code></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>LastAutoEmailChangeDate*</strong></td>
@@ -675,7 +692,7 @@ __<a name="type-emaildetails">`EmailDetails`</a>__
  </tr>
  <tr></tr>
  <tr>
-  <td><code>43b596ee817f451f98eab1d848a4051a.protect@whoisguard.com</code></td>
+  <td><code>43b596ee817f451f98eab1d848a4051a.protect＠whoisguard.com</code></td>
  </tr>
 </table>
 
@@ -834,21 +851,21 @@ const GetInfo = async (domain, client) => {
 ```
 ```js
 { Status: 'Ok',
-  ID: 428981,
-  DomainName: 'rqt-example-2019-7-27-19-54-15.com',
+  ID: 429217,
+  DomainName: 'rqt-example-2019-7-31-00-44-48.com',
   OwnerName: 'zavr',
   IsOwner: true,
   IsPremium: false,
   DomainDetails: 
-   { CreatedDate: '07/27/2019',
-     ExpiredDate: '07/27/2020',
+   { CreatedDate: '07/30/2019',
+     ExpiredDate: '07/30/2020',
      NumYears: 0 },
   Whoisguard: 
    { Enabled: 'True',
-     ID: 351554,
-     ExpiredDate: '07/27/2020',
+     ID: 351742,
+     ExpiredDate: '07/30/2020',
      EmailDetails: 
-      { WhoisGuardEmail: '84fd7a62ec004d3f834b71e4747e19ce.protect@whoisguard.com',
+      { WhoisGuardEmail: '884fd91762ef47b3adcd3391cd0f001a.protect@whoisguard.com',
         ForwardedTo: 'zoidberg@futurama.bz',
         LastAutoEmailChangeDate: '',
         AutoEmailChangeFrequencyDays: 3 } },
@@ -886,12 +903,12 @@ __<a name="type-getlist">`GetList`</a>__: Options to get a list of domains. http
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center">type</td>
-  <td><em>('ALL' | 'EXPIRING' | 'EXPIRED')</em></td>
+  <td><em>string</em></td>
   <td rowSpan="3"><code>ALL</code></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The type of domains.</td>
+  <td>The type of domains. Accepted values: <code>ALL</code>, <code>EXPIRING</code>, <code>EXPIRED</code>.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">filter</td>
@@ -922,12 +939,12 @@ __<a name="type-getlist">`GetList`</a>__: Options to get a list of domains. http
  </tr>
  <tr>
   <td rowSpan="3" align="center">sort</td>
-  <td><em>('name' | 'expire' | 'create')</em></td>
+  <td><em>string</em></td>
   <td rowSpan="3"><code>create</code></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The field by which to sort domains. If not given, the domains are sorted in descending order by their creation date.</td>
+  <td>The field by which to sort domains. If not given, the domains are sorted in descending order by their creation date. One of: <code>name</code>, <code>expire</code>, create`.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">desc</td>
@@ -1051,11 +1068,11 @@ const GetList = async (domain, client) => {
 ```
 ```js
 { domains: 
-   [ { ID: 428982,
-       Name: 'rqt-example-2019-7-27-19-54-50.com',
+   [ { ID: 429218,
+       Name: 'rqt-example-2019-7-31-00-45-56.com',
        User: 'zavr',
-       Created: '07/27/2019',
-       Expires: '07/27/2020',
+       Created: '07/30/2019',
+       Expires: '07/30/2020',
        IsExpired: false,
        IsLocked: false,
        AutoRenew: false,

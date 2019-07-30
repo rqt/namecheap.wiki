@@ -3,7 +3,9 @@ Methods to manipulate addresses. In contrast to the NameCheap API, it does not f
 <a name="table-of-contents"></a>
 
 - [`async getInfo(id: string|number): AddressDetail`](#async-getinfoid-stringnumber-addressdetail)
+  * [`AddressDetail`](#type-addressdetail)
 - [`async getList(): Address[]`](#async-getlist-address)
+  * [`Address`](#type-address)
 
 <p align="center"><a href="#table-of-contents">
 [[/.documentary/section-breaks/0.svg|width=25]]

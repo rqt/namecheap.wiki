@@ -107,21 +107,15 @@ __<a name="type-host">`Host`</a>__: The information about the host.
 </table>
 
 ```js
-/**
- * @param {string} domain The domain to get hosts for.
- * @param {NameCheap} client
- */
-const GetHosts = async (domain, client) => {
-  const res = await client.dns.getHosts(domain)
-  return res
-}
+const res = await namecheap.dns.getHosts('node-test.app')
+console.log(res)
 ```
 ```js
-{ Domain: 'rqt-example-2019-7-27-23-02-59.com',
+{ Domain: 'node-test.app',
   EmailType: 'FWD',
   IsUsingOurDNS: true,
   hosts: 
-   [ { HostId: 652515,
+   [ { HostId: 653304,
        Name: 'www',
        Type: 'CNAME',
        Address: 'parkingpage.namecheap.com.',
@@ -131,10 +125,10 @@ const GetHosts = async (domain, client) => {
        FriendlyName: '',
        IsActive: true,
        IsDDNSEnabled: false },
-     { HostId: 652516,
+     { HostId: 653305,
        Name: '@',
        Type: 'URL',
-       Address: 'http://www.rqt-example-2019-7-27-23-02-59.com?from=@',
+       Address: 'http://www.node-test.app?from=@',
        MXPref: 10,
        TTL: 1800,
        AssociatedAppTitle: '',
@@ -213,15 +207,15 @@ __<a name="type-dnssetoptions">`DNSSetOptions`</a>__: Additional options to set 
   <th>Type &amp; Description</th>
  </tr></thead>
  <tr>
-  <td rowSpan="3" align="center"><strong>EmailType*</strong></td>
+  <td rowSpan="3" align="center">EmailType</td>
   <td><em>string</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>Possible values are MXE, MX, FWD, OX.</td>
+  <td>Possible values are <code>MXE</code>, <code>MX</code>, <code>FWD</code>, <code>OX</code>.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>Flag*</strong></td>
+  <td rowSpan="3" align="center">Flag</td>
   <td><em>number</em></td>
  </tr>
  <tr></tr>
@@ -229,7 +223,7 @@ __<a name="type-dnssetoptions">`DNSSetOptions`</a>__: Additional options to set 
   <td>Is an unsigned integer between 0 and 255. The flag value is an 8-bit number, the most significant bit of which indicates the criticality of understanding of a record by a CA. It's recommended to use '0'.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>Tag*</strong></td>
+  <td rowSpan="3" align="center">Tag</td>
   <td><em>string</em></td>
  </tr>
  <tr></tr>
@@ -256,9 +250,9 @@ const { hosts: updated } = await client.dns.getHosts(domain)
 console.log('Updated: ', updated)
 ```
 ```js
-Result: { Domain: 'rqt-example-2019-7-27-23-04-05.com',
+Result: { Domain: 'rqt-example-2019-7-31-01-05-42.com',
   IsSuccess: true }
-Updated:  [ { HostId: 652519,
+Updated:  [ { HostId: 653325,
     Name: '@',
     Type: 'A',
     Address: '192.168.1.0',
@@ -268,7 +262,7 @@ Updated:  [ { HostId: 652519,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 652517,
+  { HostId: 653323,
     Name: 'www',
     Type: 'CNAME',
     Address: 'parkingpage.namecheap.com.',
@@ -278,10 +272,10 @@ Updated:  [ { HostId: 652519,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 652518,
+  { HostId: 653324,
     Name: '@',
     Type: 'URL',
-    Address: 'http://www.rqt-example-2019-7-27-23-04-05.com?from=@',
+    Address: 'http://www.rqt-example-2019-7-31-01-05-42.com?from=@',
     MXPref: 10,
     TTL: 1800,
     AssociatedAppTitle: '',
