@@ -229,6 +229,8 @@ __<a name="type-address">`Address`</a>__
  </tr>
 </table>
 
+_This method does not accept any arguments, and will always return the full list of addresses._
+
 <table>
 <tr><th><a href="../blob/master/example/run/address/get-list.js">Source</a></th><th>Output</th></tr>
 <tr><td>
