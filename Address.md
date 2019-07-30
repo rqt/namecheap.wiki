@@ -4,7 +4,7 @@ Methods to manipulate addresses. In contrast to the NameCheap API, it does not f
 
 - [`async getInfo(id: string|number): AddressDetail`](#async-getinfoid-stringnumber-addressdetail)
   * [`AddressDetail`](#type-addressdetail)
-- [`async getList(): Address[]`](#async-getlist-address)
+- [`async getList(): !Array<!Address>`](#async-getlist-arrayaddress)
   * [`Address`](#type-address)
 
 <p align="center"><a href="#table-of-contents">
@@ -193,7 +193,7 @@ const res =
 [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 
-## `async getList(): Address[]`
+## `async getList(): !Array<!Address>`
 
 Gets a list of address IDs and address names associated with the user account.
 
