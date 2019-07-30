@@ -154,12 +154,11 @@ _The example shows how to get the details of the default address, which can then
 <tr><td>
 
 ```js
-const addresses =
-  await namecheap.address.getList()
-const { AddressId } =
-  addresses.find(({ IsDefault }) => IsDefault)
+const { AddressId: id } =
+  (await namecheap.address.getList())
+    .find(({ IsDefault: d }) => d)
 const res =
-  await namecheap.address.getInfo(AddressId)
+  await namecheap.address.getInfo(id)
 ```
 </td>
 <td>
