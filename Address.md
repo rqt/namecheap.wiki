@@ -223,8 +223,7 @@ __<a name="type-address">`Address`</a>__
 <tr><td>
 
 ```js
-const res = await namecheap.address.getList()
-console.log(res)
+await namecheap.address.getList()
 ```
 </td>
 <td>
