@@ -218,15 +218,17 @@ __<a name="type-address">`Address`</a>__
  </tr>
 </table>
 
+<table>
+<tr><th><a href="../blob/master/example/run/address/get-list.js">Source</a></th><th>Output</th></tr>
+<tr><td>
+
 ```js
-/**
- * @param {NameCheap} client
- */
-const GetList = async (client) => {
-  const res = await client.address.getList()
-  return res
-}
+const res = await namecheap.address.getList()
+console.log(res)
 ```
+</td>
+<td>
+
 ```js
 [ { AddressId: 0,
     AddressName: 'Primary Address',
@@ -235,6 +237,8 @@ const GetList = async (client) => {
     AddressName: 'Planet Express',
     IsDefault: true } ]
 ```
+</td></tr>
+</table>
 
 
 
