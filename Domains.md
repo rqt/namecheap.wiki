@@ -551,39 +551,33 @@ __<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain
 | hosts    | <em>boolean</em> |             |
 </details>
 
-```js
-/**
- * @param {string} domain The domain to get info about.
- * @param {NameCheap} client
- */
-const GetInfo = async (domain, client) => {
-  // Info with options.
-  await client.domains.getInfo({ domain })
+---
 
-  // Simplified info with a string.
-  const res = await client.domains.getInfo(domain)
-  return res
-}
+_The [example](../blob/master/example/run/domains/get-info) shows how to retrieve information about a registered domain on the account._
+
+```js
+const res = await namecheap.domains.getInfo('node-test.app')
+console.log(res)
 ```
 ```js
 { Status: 'Ok',
-  ID: 429217,
-  DomainName: 'rqt-example-2019-7-31-00-44-48.com',
+  ID: 429211,
+  DomainName: 'node-test.app',
   OwnerName: 'zavr',
   IsOwner: true,
   IsPremium: false,
   DomainDetails: 
    { CreatedDate: '07/30/2019',
-     ExpiredDate: '07/30/2020',
+     ExpiredDate: '07/30/2021',
      NumYears: 0 },
   Whoisguard: 
    { Enabled: 'True',
-     ID: 351742,
+     ID: 351736,
      ExpiredDate: '07/30/2020',
      EmailDetails: 
-      { WhoisGuardEmail: '884fd91762ef47b3adcd3391cd0f001a.protect@whoisguard.com',
+      { WhoisGuardEmail: '512e9fdd4bde4d698aa1301873e7206a.protect@whoisguard.com',
         ForwardedTo: 'zoidberg@futurama.bz',
-        LastAutoEmailChangeDate: '',
+        LastAutoEmailChangeDate: '07/30/2019',
         AutoEmailChangeFrequencyDays: 3 } },
   PremiumDnsSubscription: 
    { UseAutoRenew: false,
