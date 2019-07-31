@@ -456,27 +456,27 @@ __<a name="type-getinfo">`GetInfo`</a>__: Options to get info about a domain. ht
 | host        | <em>string</em> | The hosted domain name for which domain information needs to be requested. |
 
 
-__<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain returned by domains.getinfo method.
+__<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain returned by the `domains.getinfo` method.
 
 
-|            Name             |                              Type                               |                                           Description                                           |
-| --------------------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| __DomainName*__             | <em>string</em>                                                 | Domain name for which the information was requested, e.g., `example.com`.                       |
-| __OwnerName*__              | <em>string</em>                                                 | User account under which the domain is registered, e.g., `rqt`.                                 |
-| __ID*__                     | <em>number</em>                                                 | Unique integer value that represents the domain,e.g., `314928`.                                 |
-| __IsOwner*__                | <em>boolean</em>                                                | Indicates whether the API user is the owner of the domain, e.g., `true`.                        |
-| __IsPremium*__              | <em>boolean</em>                                                | Indicates whether the domain name is premium, e.g., `false`.                                    |
-| __Status*__                 | <em>string</em>                                                 | Indicates the status of the domain, e.g., `Ok`.<br/>Possible values: `Ok`, `Locked`, `Expired`. |
-| __DomainDetails*__          | <em>[DomainDetails](#type-domaindetails)</em>                   |                                                                                                 |
-| __LockDetails*__            | <em>[LockDetails](#type-lockdetails)</em>                       |                                                                                                 |
-| __Whoisguard*__             | <em>[Whoisguard](#type-whoisguard)</em>                         |                                                                                                 |
-| __PremiumDnsSubscription*__ | <em>[PremiumDnsSubscription](#type-premiumdnssubscription)</em> |                                                                                                 |
-| __DnsDetails*__             | <em>[DnsDetails](#type-dnsdetails)</em>                         |                                                                                                 |
-| __Modificationrights*__     | <em>[ModificationRights](#type-modificationrights)</em>         |                                                                                                 |
+|            Name             |                                                                   Type                                                                    |                                           Description                                           |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| __DomainName*__             | <em>string</em>                                                                                                                           | Domain name for which the information was requested, e.g., `example.com`.                       |
+| __OwnerName*__              | <em>string</em>                                                                                                                           | User account under which the domain is registered, e.g., `rqt`.                                 |
+| __ID*__                     | <em>number</em>                                                                                                                           | Unique integer value that represents the domain,e.g., `314928`.                                 |
+| __IsOwner*__                | <em>boolean</em>                                                                                                                          | Indicates whether the API user is the owner of the domain, e.g., `true`.                        |
+| __IsPremium*__              | <em>boolean</em>                                                                                                                          | Indicates whether the domain name is premium, e.g., `false`.                                    |
+| __Status*__                 | <em>string</em>                                                                                                                           | Indicates the status of the domain, e.g., `Ok`.<br/>Possible values: `Ok`, `Locked`, `Expired`. |
+| __DomainDetails*__          | <em><a href="#type-domaindetails" title="Primary information about the domain.">DomainDetails</a></em>                                    |                                                                                                 |
+| __LockDetails*__            | <em>[LockDetails](#type-lockdetails)</em>                                                                                                 |                                                                                                 |
+| __Whoisguard*__             | <em><a href="#type-whoisguard" title="Whois information.">Whoisguard</a></em>                                                             |                                                                                                 |
+| __PremiumDnsSubscription*__ | <em><a href="#type-premiumdnssubscription" title="Information about the Premium DNS value-added service.">PremiumDnsSubscription</a></em> |                                                                                                 |
+| __DnsDetails*__             | <em><a href="#type-dnsdetails" title="DNS information, such as nameservers, _etc_.">DnsDetails</a></em>                                   |                                                                                                 |
+| __Modificationrights*__     | <em>[ModificationRights](#type-modificationrights)</em>                                                                                   |                                                                                                 |
 
 
 <details>
- <summary><strong><a name="type-domaindetails"><code>DomainDetails</code></a></strong></summary>
+ <summary><strong><a name="type-domaindetails"><code>DomainDetails</code></a></strong>: Primary information about the domain.</summary>
 
 |       Name       |      Type       | Description  |
 | ---------------- | --------------- | ------------ |
@@ -491,7 +491,7 @@ __<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain
 
 
 <details>
- <summary><strong><a name="type-whoisguard"><code>Whoisguard</code></a></strong></summary>
+ <summary><strong><a name="type-whoisguard"><code>Whoisguard</code></a></strong>: Whois information.</summary>
 
 |       Name        |                    Type                     | Description  |
 | ----------------- | ------------------------------------------- | ------------ |
@@ -515,7 +515,7 @@ __<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain
 
 
 <details>
- <summary><strong><a name="type-premiumdnssubscription"><code>PremiumDnsSubscription</code></a></strong></summary>
+ <summary><strong><a name="type-premiumdnssubscription"><code>PremiumDnsSubscription</code></a></strong>: Information about the Premium DNS value-added service.</summary>
 
 |        Name         |       Type       | Description |
 | ------------------- | ---------------- | ----------- |
@@ -528,7 +528,7 @@ __<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain
 
 
 <details>
- <summary><strong><a name="type-dnsdetails"><code>DnsDetails</code></a></strong></summary>
+ <summary><strong><a name="type-dnsdetails"><code>DnsDetails</code></a></strong>: DNS information, such as nameservers, <em>etc</em>.</summary>
 
 |         Name          |             Type              |                        Description                         |
 | --------------------- | ----------------------------- | ---------------------------------------------------------- |
