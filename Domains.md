@@ -553,7 +553,7 @@ __<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain
 
 ---
 
-_The [example](../blob/master/example/run/domains/get-info) shows how to retrieve information about a registered domain on the account._
+_The [example](../blob/master/example/run/domains/get-info.js) shows how to retrieve information about a registered domain on the account._
 
 ```js
 const res = await namecheap.domains.getInfo('node-test.app')
