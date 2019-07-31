@@ -448,168 +448,41 @@ const Check = async (domain, client) => {
 Returns information about the requested domain.
 
 __<a name="type-getinfo">`GetInfo`</a>__: Options to get info about a domain. https://www.namecheap.com/support/api/methods/domains/get-info.aspx
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>domain*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>The domain to get info about.</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center">host</td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>The hosted domain name for which domain information needs to be requested.</td>
- </tr>
-</table>
 
 
-__<a name="type-domaininfo">`DomainInfo`</a>__
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>DomainName*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>Domain name for which the information was requested, e.g., <code>example.com</code>.</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>OwnerName*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>User account under which the domain is registered, e.g., <code>rqt</code>.</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>ID*</strong></td>
-  <td><em>number</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>Unique integer value that represents the domain,e.g., <code>314928</code>.</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>IsOwner*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>Indicates whether the API user is the owner of the domain, e.g., <code>true</code>.</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>IsPremium*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>Indicates whether the domain name is premium, e.g., <code>false</code>.</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>Status*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>Indicates the status of the domain, e.g., <code>Ok</code>.
-Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>DomainDetails*</strong></td>
-  <td><em><a href="#type-domaindetails">DomainDetails</a></em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>LockDetails*</strong></td>
-  <td><em><a href="#type-lockdetails">LockDetails</a></em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>Whoisguard*</strong></td>
-  <td><em><a href="#type-whoisguard">Whoisguard</a></em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>PremiumDnsSubscription*</strong></td>
-  <td><em><a href="#type-premiumdnssubscription">PremiumDnsSubscription</a></em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>DnsDetails*</strong></td>
-  <td><em><a href="#type-dnsdetails">DnsDetails</a></em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>Modificationrights*</strong></td>
-  <td><em><a href="#type-modificationrights">ModificationRights</a></em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
-</table>
+|    Name     |      Type       |                                Description                                 |
+| ----------- | --------------- | -------------------------------------------------------------------------- |
+| __domain*__ | <em>string</em> | The domain to get info about.                                              |
+| host        | <em>string</em> | The hosted domain name for which domain information needs to be requested. |
+
+
+__<a name="type-domaininfo">`DomainInfo`</a>__: The information about the domain returned by domains.getinfo method.
+
+
+|            Name             |                              Type                               |                                           Description                                           |
+| --------------------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| __DomainName*__             | <em>string</em>                                                 | Domain name for which the information was requested, e.g., `example.com`.                       |
+| __OwnerName*__              | <em>string</em>                                                 | User account under which the domain is registered, e.g., `rqt`.                                 |
+| __ID*__                     | <em>number</em>                                                 | Unique integer value that represents the domain,e.g., `314928`.                                 |
+| __IsOwner*__                | <em>boolean</em>                                                | Indicates whether the API user is the owner of the domain, e.g., `true`.                        |
+| __IsPremium*__              | <em>boolean</em>                                                | Indicates whether the domain name is premium, e.g., `false`.                                    |
+| __Status*__                 | <em>string</em>                                                 | Indicates the status of the domain, e.g., `Ok`.<br/>Possible values: `Ok`, `Locked`, `Expired`. |
+| __DomainDetails*__          | <em>[DomainDetails](#type-domaindetails)</em>                   |                                                                                                 |
+| __LockDetails*__            | <em>[LockDetails](#type-lockdetails)</em>                       |                                                                                                 |
+| __Whoisguard*__             | <em>[Whoisguard](#type-whoisguard)</em>                         |                                                                                                 |
+| __PremiumDnsSubscription*__ | <em>[PremiumDnsSubscription](#type-premiumdnssubscription)</em> |                                                                                                 |
+| __DnsDetails*__             | <em>[DnsDetails](#type-dnsdetails)</em>                         |                                                                                                 |
+| __Modificationrights*__     | <em>[ModificationRights](#type-modificationrights)</em>         |                                                                                                 |
 
 
 <details>
  <summary><strong><a name="type-domaindetails"><code>DomainDetails</code></a></strong></summary>
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>CreatedDate*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>06/06/2018</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>ExpiredDate*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>06/06/2019</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>NumYears*</strong></td>
-  <td><em>number</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>1</td>
- </tr>
-</table>
+
+|       Name       |      Type       | Description  |
+| ---------------- | --------------- | ------------ |
+| __CreatedDate*__ | <em>string</em> | `06/06/2018` |
+| __ExpiredDate*__ | <em>string</em> | `06/06/2019` |
+| __NumYears*__    | <em>number</em> | 1            |
 </details>
 
 
@@ -619,232 +492,63 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 <details>
  <summary><strong><a name="type-whoisguard"><code>Whoisguard</code></a></strong></summary>
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>Enabled*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>true</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>ID*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>264991</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>ExpiredDate*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>06/06/2019</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>EmailDetails*</strong></td>
-  <td><em><a href="#type-emaildetails">EmailDetails</a></em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
-</table>
+
+|       Name        |                    Type                     | Description  |
+| ----------------- | ------------------------------------------- | ------------ |
+| __Enabled*__      | <em>boolean</em>                            | `true`       |
+| __ID*__           | <em>string</em>                             | `264991`     |
+| __ExpiredDate*__  | <em>string</em>                             | `06/06/2019` |
+| __EmailDetails*__ | <em>[EmailDetails](#type-emaildetails)</em> |              |
 </details>
 
 
 <details>
  <summary><strong><a name="type-emaildetails"><code>EmailDetails</code></a></strong></summary>
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>AutoEmailChangeFrequencyDays*</strong></td>
-  <td><em>number</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>0</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>ForwardedTo*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>example＠adc.sh</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>LastAutoEmailChangeDate*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>WhoisGuardEmail*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>43b596ee817f451f98eab1d848a4051a.protect＠whoisguard.com</code></td>
- </tr>
-</table>
+
+|               Name                |      Type       |                        Description                        |
+| --------------------------------- | --------------- | --------------------------------------------------------- |
+| __AutoEmailChangeFrequencyDays*__ | <em>number</em> | `0`                                                       |
+| __ForwardedTo*__                  | <em>string</em> | `example＠adc.sh`                                          |
+| __LastAutoEmailChangeDate*__      | <em>string</em> |                                                           |
+| __WhoisGuardEmail*__              | <em>string</em> | `43b596ee817f451f98eab1d848a4051a.protect＠whoisguard.com` |
 </details>
 
 
 <details>
  <summary><strong><a name="type-premiumdnssubscription"><code>PremiumDnsSubscription</code></a></strong></summary>
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>CreatedDate*</strong></td>
-  <td><em>Date</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>ExpirationDate*</strong></td>
-  <td><em>Date</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>IsActive*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>false</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>SubscriptionId*</strong></td>
-  <td><em>number</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>-1</td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>UseAutoRenew*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>false</code></td>
- </tr>
-</table>
+
+|        Name         |       Type       | Description |
+| ------------------- | ---------------- | ----------- |
+| __CreatedDate*__    | <em>Date</em>    |             |
+| __ExpirationDate*__ | <em>Date</em>    |             |
+| __IsActive*__       | <em>boolean</em> | `false`     |
+| __SubscriptionId*__ | <em>number</em>  | -1          |
+| __UseAutoRenew*__   | <em>boolean</em> | `false`     |
 </details>
 
 
 <details>
  <summary><strong><a name="type-dnsdetails"><code>DnsDetails</code></a></strong></summary>
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>DynamicDNSStatus*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>false</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>EmailType*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>FWD</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>HostCount*</strong></td>
-  <td><em>number</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>2</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>IsFailover*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>false</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>IsUsingOurDNS*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>true</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>Nameserver*</strong></td>
-  <td><em>!Array&lt;string&gt;</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>[dns1.registrar-servers.com, dns2.registrar-servers.com]</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center"><strong>ProviderType*</strong></td>
-  <td><em>string</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>CUSTOM</code> or <code>FREE</code>.</td>
- </tr>
-</table>
+
+|         Name          |             Type              |                        Description                         |
+| --------------------- | ----------------------------- | ---------------------------------------------------------- |
+| __DynamicDNSStatus*__ | <em>boolean</em>              | `false`                                                    |
+| __EmailType*__        | <em>string</em>               | `FWD`                                                      |
+| __HostCount*__        | <em>number</em>               | `2`                                                        |
+| __IsFailover*__       | <em>boolean</em>              | `false`                                                    |
+| __IsUsingOurDNS*__    | <em>boolean</em>              | `true`                                                     |
+| __Nameserver*__       | <em>!Array&lt;string&gt;</em> | `[dns1.registrar-servers.com, dns2.registrar-servers.com]` |
+| __ProviderType*__     | <em>string</em>               | `CUSTOM` or `FREE`.                                        |
 </details>
 
 
 <details>
  <summary><strong><a name="type-modificationrights"><code>ModificationRights</code></a></strong></summary>
-<table>
- <thead><tr>
-  <th>Name</th>
-  <th>Type &amp; Description</th>
- </tr></thead>
- <tr>
-  <td rowSpan="3" align="center"><strong>All*</strong></td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td><code>true</code></td>
- </tr>
- <tr>
-  <td rowSpan="3" align="center">hosts</td>
-  <td><em>boolean</em></td>
- </tr>
- <tr></tr>
- <tr>
-  <td></td>
- </tr>
-</table>
+
+|   Name   |       Type       | Description |
+| -------- | ---------------- | ----------- |
+| __All*__ | <em>boolean</em> | `true`      |
+| hosts    | <em>boolean</em> |             |
 </details>
 
 ```js
