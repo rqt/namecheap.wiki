@@ -85,7 +85,7 @@ __<a name="type-create">`Create`</a>__: Options to register a domain. https://ww
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>address*</strong></td>
-  <td><em>[!AddressDetail](../Address/3-get-info#type-addressdetail)</em></td>
+  <td><em><a href="Address#type-addressdetail">!AddressDetail</a></em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -94,7 +94,7 @@ __<a name="type-create">`Create`</a>__: Options to register a domain. https://ww
  </tr>
  <tr>
   <td rowSpan="3" align="center">billingAddress</td>
-  <td><em>[!AddressDetail](../Address/3-get-info#type-addressdetail)</em></td>
+  <td><em><a href="Address#type-addressdetail">!AddressDetail</a></em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -103,7 +103,7 @@ __<a name="type-create">`Create`</a>__: Options to register a domain. https://ww
  </tr>
  <tr>
   <td rowSpan="3" align="center">registrantAddress</td>
-  <td><em>[!AddressDetail](../Address/3-get-info#type-addressdetail)</em></td>
+  <td><em><a href="Address#type-addressdetail">!AddressDetail</a></em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -112,7 +112,7 @@ __<a name="type-create">`Create`</a>__: Options to register a domain. https://ww
  </tr>
  <tr>
   <td rowSpan="3" align="center">techAddress</td>
-  <td><em>[!AddressDetail](../Address/3-get-info#type-addressdetail)</em></td>
+  <td><em><a href="Address#type-addressdetail">!AddressDetail</a></em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -121,7 +121,7 @@ __<a name="type-create">`Create`</a>__: Options to register a domain. https://ww
  </tr>
  <tr>
   <td rowSpan="3" align="center">adminAddress</td>
-  <td><em>[!AddressDetail](../Address/3-get-info#type-addressdetail)</em></td>
+  <td><em><a href="Address#type-addressdetail">!AddressDetail</a></em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -529,7 +529,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>DomainDetails*</strong></td>
-  <td><em>[DomainDetails](#type-domaindetails)</em></td>
+  <td><em><a href="#type-domaindetails">DomainDetails</a></em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -537,7 +537,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>LockDetails*</strong></td>
-  <td><em>[LockDetails](#type-lockdetails)</em></td>
+  <td><em><a href="#type-lockdetails">LockDetails</a></em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -545,7 +545,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>Whoisguard*</strong></td>
-  <td><em>[Whoisguard](#type-whoisguard)</em></td>
+  <td><em><a href="#type-whoisguard">Whoisguard</a></em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -553,7 +553,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>PremiumDnsSubscription*</strong></td>
-  <td><em>[PremiumDnsSubscription](#type-premiumdnssubscription)</em></td>
+  <td><em><a href="#type-premiumdnssubscription">PremiumDnsSubscription</a></em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -561,7 +561,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>DnsDetails*</strong></td>
-  <td><em>[DnsDetails](#type-dnsdetails)</em></td>
+  <td><em><a href="#type-dnsdetails">DnsDetails</a></em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -569,7 +569,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>Modificationrights*</strong></td>
-  <td><em>[ModificationRights](#type-modificationrights)</em></td>
+  <td><em><a href="#type-modificationrights">ModificationRights</a></em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -647,7 +647,7 @@ __<a name="type-whoisguard">`Whoisguard`</a>__
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>EmailDetails*</strong></td>
-  <td><em>[EmailDetails](#type-emaildetails)</em></td>
+  <td><em><a href="#type-emaildetails">EmailDetails</a></em></td>
  </tr>
  <tr></tr>
  <tr>
