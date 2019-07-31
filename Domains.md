@@ -579,7 +579,9 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>__<a name="type-domaindetails">`DomainDetails`</a>__</summary>
+ <summary>
+
+ __<a name="type-domaindetails">`DomainDetails`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -618,7 +620,9 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>__<a name="type-whoisguard">`Whoisguard`</a>__</summary>
+ <summary>
+
+ __<a name="type-whoisguard">`Whoisguard`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -661,7 +665,9 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>__<a name="type-emaildetails">`EmailDetails`</a>__</summary>
+ <summary>
+
+ __<a name="type-emaildetails">`EmailDetails`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -704,7 +710,9 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>__<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__</summary>
+ <summary>
+
+ __<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -755,7 +763,9 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>__<a name="type-dnsdetails">`DnsDetails`</a>__</summary>
+ <summary>
+
+ __<a name="type-dnsdetails">`DnsDetails`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -822,7 +832,9 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>__<a name="type-modificationrights">`ModificationRights`</a>__</summary>
+ <summary>
+
+ __<a name="type-modificationrights">`ModificationRights`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
