@@ -12,13 +12,13 @@ Methods to check availability, register and retrieve account domains' info.
 - [`async getInfo(options: string|GetInfo): DomainInfo`](#async-getinfooptions-stringgetinfo-domaininfo)
   * [`GetInfo`](#type-getinfo)
   * [`DomainInfo`](#type-domaininfo)
-  * [`DomainDetails`](#type-domaindetails)
+  * [<code>DomainDetails</code>](#type-domaindetails)
   * [`LockDetails`](#type-lockdetails)
-  * [`Whoisguard`](#type-whoisguard)
-  * [`EmailDetails`](#type-emaildetails)
-  * [`PremiumDnsSubscription`](#type-premiumdnssubscription)
-  * [`DnsDetails`](#type-dnsdetails)
-  * [`ModificationRights`](#type-modificationrights)
+  * [<code>Whoisguard</code>](#type-whoisguard)
+  * [<code>EmailDetails</code>](#type-emaildetails)
+  * [<code>PremiumDnsSubscription</code>](#type-premiumdnssubscription)
+  * [<code>DnsDetails</code>](#type-dnsdetails)
+  * [<code>ModificationRights</code>](#type-modificationrights)
 - [`async getList(options?: GetList): { domains, TotalItems, CurrentPage, PageSize }`](#async-getlistoptions-getlist--domains-totalitems-currentpage-pagesize-)
   * [`GetList`](#type-getlist)
   * [`Domain`](#type-domain)
@@ -579,9 +579,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>
-
- __<a name="type-domaindetails">`DomainDetails`</a>__</summary>
+ <summary><strong><a name="type-domaindetails"><code>DomainDetails</code></a></strong></summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -620,9 +618,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>
-
- __<a name="type-whoisguard">`Whoisguard`</a>__</summary>
+ <summary><strong><a name="type-whoisguard"><code>Whoisguard</code></a></strong></summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -665,9 +661,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>
-
- __<a name="type-emaildetails">`EmailDetails`</a>__</summary>
+ <summary><strong><a name="type-emaildetails"><code>EmailDetails</code></a></strong></summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -710,9 +704,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>
-
- __<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__</summary>
+ <summary><strong><a name="type-premiumdnssubscription"><code>PremiumDnsSubscription</code></a></strong></summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -763,9 +755,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>
-
- __<a name="type-dnsdetails">`DnsDetails`</a>__</summary>
+ <summary><strong><a name="type-dnsdetails"><code>DnsDetails</code></a></strong></summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -832,9 +822,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 
 
 <details>
- <summary>
-
- __<a name="type-modificationrights">`ModificationRights`</a>__</summary>
+ <summary><strong><a name="type-modificationrights"><code>ModificationRights</code></a></strong></summary>
 <table>
  <thead><tr>
   <th>Name</th>
