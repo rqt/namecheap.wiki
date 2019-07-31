@@ -533,7 +533,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>LockDetails*</strong></td>
@@ -541,7 +541,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>Whoisguard*</strong></td>
@@ -549,7 +549,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>PremiumDnsSubscription*</strong></td>
@@ -557,7 +557,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>DnsDetails*</strong></td>
@@ -565,7 +565,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>Modificationrights*</strong></td>
@@ -573,7 +573,7 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
 </table>
 
@@ -651,7 +651,7 @@ __<a name="type-whoisguard">`Whoisguard`</a>__
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
 </table>
 
@@ -684,7 +684,7 @@ __<a name="type-emaildetails">`EmailDetails`</a>__
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>WhoisGuardEmail*</strong></td>
@@ -709,7 +709,7 @@ __<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>ExpirationDate*</strong></td>
@@ -717,7 +717,7 @@ __<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>IsActive*</strong></td>
@@ -831,7 +831,7 @@ __<a name="type-modificationrights">`ModificationRights`</a>__
  </tr>
  <tr></tr>
  <tr>
-  <td>null</td>
+  <td></td>
  </tr>
 </table>
 
