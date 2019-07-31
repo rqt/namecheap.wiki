@@ -578,7 +578,8 @@ Possible values: <code>Ok</code>, <code>Locked</code>, <code>Expired</code>.</td
 </table>
 
 
-__<a name="type-domaindetails">`DomainDetails`</a>__
+<details>
+ <summary>__<a name="type-domaindetails">`DomainDetails`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -609,13 +610,15 @@ __<a name="type-domaindetails">`DomainDetails`</a>__
   <td>1</td>
  </tr>
 </table>
+</details>
 
 
 `Object` __<a name="type-lockdetails">`LockDetails`</a>__
 
 
 
-__<a name="type-whoisguard">`Whoisguard`</a>__
+<details>
+ <summary>__<a name="type-whoisguard">`Whoisguard`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -654,9 +657,11 @@ __<a name="type-whoisguard">`Whoisguard`</a>__
   <td></td>
  </tr>
 </table>
+</details>
 
 
-__<a name="type-emaildetails">`EmailDetails`</a>__
+<details>
+ <summary>__<a name="type-emaildetails">`EmailDetails`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -695,9 +700,11 @@ __<a name="type-emaildetails">`EmailDetails`</a>__
   <td><code>43b596ee817f451f98eab1d848a4051a.protect＠whoisguard.com</code></td>
  </tr>
 </table>
+</details>
 
 
-__<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__
+<details>
+ <summary>__<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -744,9 +751,11 @@ __<a name="type-premiumdnssubscription">`PremiumDnsSubscription`</a>__
   <td><code>false</code></td>
  </tr>
 </table>
+</details>
 
 
-__<a name="type-dnsdetails">`DnsDetails`</a>__
+<details>
+ <summary>__<a name="type-dnsdetails">`DnsDetails`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -809,9 +818,11 @@ __<a name="type-dnsdetails">`DnsDetails`</a>__
   <td><code>CUSTOM</code> or <code>FREE</code>.</td>
  </tr>
 </table>
+</details>
 
 
-__<a name="type-modificationrights">`ModificationRights`</a>__
+<details>
+ <summary>__<a name="type-modificationrights">`ModificationRights`</a>__</summary>
 <table>
  <thead><tr>
   <th>Name</th>
@@ -834,6 +845,7 @@ __<a name="type-modificationrights">`ModificationRights`</a>__
   <td></td>
  </tr>
 </table>
+</details>
 
 ```js
 /**
