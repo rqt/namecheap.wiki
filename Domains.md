@@ -24,7 +24,7 @@ Methods to check availability, register and retrieve account domains' info.
   * [`Domain`](#type-domain)
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg|width=25]]
+  [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
 ## `async create(`<br/>&nbsp;&nbsp;`options: Create,`<br/>`): RegistrationResult`
@@ -265,19 +265,19 @@ const Create = async (domain, client) => {
 }
 ```
 ```js
-{ Domain: 'rqt-example-2019-7-31-00-41-51.com',
+{ Domain: 'rqt-example-2019-8-2-02-10-40.com',
   Registered: true,
   ChargedAmount: '9.0600',
-  DomainID: 429215,
-  OrderID: 1548540,
-  TransactionID: 2118751,
+  DomainID: 429345,
+  OrderID: 1549917,
+  TransactionID: 2120535,
   WhoisguardEnable: true,
   FreePositiveSSL: false,
   NonRealTimeDomain: false }
 ```
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/1.svg|width=25]]
+  [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 
 ## `async check(`<br/>&nbsp;&nbsp;`options: string|Check,`<br/>`): DomainCheck[]`
@@ -341,15 +341,15 @@ __<a name="type-domaincheck">`DomainCheck`</a>__: The result of the check.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>PremiumRegistrationPrice*</strong></td>
-  <td><em>boolean</em></td>
+  <td><em>string</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The registration price for the premium domain.</td>
+  <td>The registration price for the premium domain as returned by the API, e.g., <code>76.7000</code>.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>PremiumRenewalPrice*</strong></td>
-  <td><em>boolean</em></td>
+  <td><em>string</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -357,15 +357,15 @@ __<a name="type-domaincheck">`DomainCheck`</a>__: The result of the check.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>PremiumRestorePrice*</strong></td>
-  <td><em>boolean</em></td>
+  <td><em>string</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td>The restore price for the premium domain.</td>
+  <td>The restore price for the premium domain as returned by the API, e.g., <code>206.7000</code>.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>PremiumTransferPrice*</strong></td>
-  <td><em>boolean</em></td>
+  <td><em>string</em></td>
  </tr>
  <tr></tr>
  <tr>
@@ -440,7 +440,7 @@ const Check = async (domain, client) => {
 ```
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/2.svg|width=25]]
+  [[/.documentary/section-breaks/2.svg|width=25]]
 </a></p>
 
 ## `async getInfo(`<br/>&nbsp;&nbsp;`options: string|GetInfo,`<br/>`): DomainInfo`
@@ -597,7 +597,7 @@ console.log(res)
 ```
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/3.svg|width=25]]
+  [[/.documentary/section-breaks/3.svg|width=25]]
 </a></p>
 
 ## `async getList(`<br/>&nbsp;&nbsp;`options?: GetList,`<br/>`): { domains, TotalItems, CurrentPage, PageSize }`
@@ -778,11 +778,11 @@ const GetList = async (domain, client) => {
 ```
 ```js
 { domains: 
-   [ { ID: 429218,
-       Name: 'rqt-example-2019-7-31-00-45-56.com',
+   [ { ID: 429347,
+       Name: 'rqt-example-2019-8-2-02-11-01.com',
        User: 'zavr',
-       Created: '07/30/2019',
-       Expires: '07/30/2020',
+       Created: '08/01/2019',
+       Expires: '08/01/2020',
        IsExpired: false,
        IsLocked: false,
        AutoRenew: false,

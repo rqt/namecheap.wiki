@@ -9,7 +9,7 @@ Methods to work with DNS.
   * [`DNSSetOptions`](#type-dnssetoptions)
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg|width=25]]
+  [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
 ## `async getHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>`): Hosts`
@@ -138,7 +138,7 @@ console.log(res)
 ```
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/1.svg|width=25]]
+  [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 
 ## `async setHosts(`<br/>&nbsp;&nbsp;`domain: string,`<br/>&nbsp;&nbsp;`hosts: !Array<!HostParams>,`<br/>&nbsp;&nbsp;`opts: !DNSSetOptions,`<br/>`): { Domain: string, IsSuccess: boolean }`
@@ -250,9 +250,8 @@ const { hosts: updated } = await client.dns.getHosts(domain)
 console.log('Updated: ', updated)
 ```
 ```js
-Result: { Domain: 'rqt-example-2019-7-31-01-05-42.com',
-  IsSuccess: true }
-Updated:  [ { HostId: 653325,
+Result: { Domain: 'rqt-example-2019-8-2-02-10-43.com', IsSuccess: true }
+Updated:  [ { HostId: 653944,
     Name: '@',
     Type: 'A',
     Address: '192.168.1.0',
@@ -262,7 +261,7 @@ Updated:  [ { HostId: 653325,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 653323,
+  { HostId: 653942,
     Name: 'www',
     Type: 'CNAME',
     Address: 'parkingpage.namecheap.com.',
@@ -272,10 +271,10 @@ Updated:  [ { HostId: 653325,
     FriendlyName: '',
     IsActive: true,
     IsDDNSEnabled: false },
-  { HostId: 653324,
+  { HostId: 653943,
     Name: '@',
     Type: 'URL',
-    Address: 'http://www.rqt-example-2019-7-31-01-05-42.com?from=@',
+    Address: 'http://www.rqt-example-2019-8-2-02-10-43.com?from=@',
     MXPref: 10,
     TTL: 1800,
     AssociatedAppTitle: '',

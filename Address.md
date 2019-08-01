@@ -8,7 +8,7 @@ Methods to manipulate addresses. In contrast to the NameCheap API, it does not f
   * [`Address`](#type-address)
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg|width=25]]
+  [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
 
@@ -190,7 +190,7 @@ const res =
 </table>
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/1.svg|width=25]]
+  [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 
 ## `async getList(): !Array<!Address>`

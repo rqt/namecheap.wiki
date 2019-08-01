@@ -1,5 +1,5 @@
 <p align="center"><a href="#wiki-body">
-[[/.documentary/section-breaks/-1.svg]]
+  [[/.documentary/section-breaks/-1.svg]]
 </a></p>
 
 <kbd><a href="https://github.com/rqt/namecheap">Back To Readme</a></kbd>

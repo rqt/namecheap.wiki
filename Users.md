@@ -16,7 +16,7 @@ Methods related to the user and allowing to fetch the price for a given user, si
   * [`WhoisRenew`](#type-whoisrenew)
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg|width=25]]
+  [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
 ## `async getPricing(`<br/>&nbsp;&nbsp;`options: GetPricing,`<br/>`): Pricing`
